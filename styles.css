@@ -400,6 +400,24 @@ abbr:hover {
     transform: translateY(-1px);
 }
 
+/* RESEARCH AND PUBLICATIONS */
+#researchandpublications {
+    width: 100%;
+    min-height: 100vh;
+    padding: 5rem 4rem;
+    background-color: #FFFFFF;
+    color: #0C0613;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+        'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.research {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    color: #0C0613;
+    margin: 0 0 3rem;
+    text-align: left;
+}
+
 /* FULL-SCREEN PROJECT MODAL */
 
 .project-modal {
