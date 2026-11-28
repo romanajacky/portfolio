@@ -400,22 +400,78 @@ abbr:hover {
     transform: translateY(-1px);
 }
 
-/* RESEARCH AND PUBLICATIONS */
+
+/*FEATURED PUBLICATIONS*/
+
 #researchandpublications {
-    width: 100%;
-    min-height: 100vh;
-    padding: 5rem 4rem;
-    background-color: #FFFFFF;
-    color: #0C0613;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
-        'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 60px 8%;
 }
 
-.research {
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
-    color: #0C0613;
-    margin: 0 0 3rem;
-    text-align: left;
+#researchandpublications .research {
+    margin-bottom: 35px;
+}
+
+.publication {
+    max-width: 950px;
+    margin-bottom: 45px;
+}
+
+.publication-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.publication-title a {
+    color: #D8B4FE;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.publication-title a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.publicationintroduction {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 900px;
+}
+
+.publication > a {
+    display: inline-block;
+    color: #D8B4FE;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    transition: color 0.3s ease;
+}
+
+.publication > a:hover {
+    color: #FFFFFF;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    #researchandpublications {
+        padding: 40px 6%;
+    }
+
+    .publication-title {
+        font-size: 17px;
+    }
+
+    .publicationintroduction {
+        font-size: 14px;
+        line-height: 1.7;
+    }
 }
 
 /* FULL-SCREEN PROJECT MODAL */
