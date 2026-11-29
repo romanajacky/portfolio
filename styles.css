@@ -464,7 +464,7 @@ abbr:hover {
 #researchandpublications .publication-title {
     margin: 0 0 22px;
 
-    color: #263746;
+    color: #edf2f7;
     font-size: 21px;
     font-weight: 600;
     line-height: 1.6;
@@ -472,7 +472,7 @@ abbr:hover {
 }
 
 #researchandpublications .publication-title a {
-    color: #263746;
+    color: #edf2f7;
     text-decoration: none;
 
     overflow-wrap: anywhere;
