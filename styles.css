@@ -501,7 +501,7 @@ a.view-publication:hover {
     color: #0C0613;
 }
 
-#work a.view-publication:active {
+a.view-publication:active {
     background-color: #0C0613;
     color: #FFFFFF;
     transform: translateY(-1px);
