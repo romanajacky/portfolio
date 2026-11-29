@@ -471,18 +471,6 @@ abbr:hover {
     overflow-wrap: anywhere;
 }
 
-#researchandpublications .publication-title a {
-    color: #edf2f7;
-    text-decoration: none;
-
-    overflow-wrap: anywhere;
-    transition: color 0.3s ease;
-}
-
-#researchandpublications .publication-title a:hover {
-    color: #416F91;
-}
-
 /* PUBLICATION DESCRIPTION */
 
 #researchandpublications .publicationintroduction {
@@ -492,32 +480,6 @@ abbr:hover {
     font-size: 1rem;
     line-height: 1.7;
     overflow-wrap: anywhere;
-}
-
-/* VIEW PUBLICATION LINK */
-#researchandpublications .publication > a. view-project {
-    display: inline-block;
-    padding: 0.65rem 1.1rem;
-    margin: 0.25rem 0 0;
-    background-color: #edf2f7;
-    color: #0C0613;
-    text-decoration: none;
-    font-size: 0.9rem;
-    font-weight: 600;
-    border-radius: 6px;
-    transition: background-color 0.2s ease, transform 0.2s ease;
-    border: 1.5px solid #0C0613;
-}
-
-#researchandpublications .publication > a:hover {
-    background-color: #D8B4FE;
-    color: #0C0613;
-}
-
-#researchandpublications .publication:active {
-    background-color: #0C0613;
-    color: #FFFFFF;
-    transform: translateY(-1px);
 }
 
 /* FULL-SCREEN PROJECT MODAL */
