@@ -482,6 +482,31 @@ abbr:hover {
     overflow-wrap: anywhere;
 }
 
+a.view-publication {
+    display: inline-block;
+    padding: 0.65rem 1.1rem;
+    margin: 0.25rem 0 0;
+    background-color: #edf2f7;
+    color: #0C0613;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    border: 1.5px solid #0C0613;
+}
+
+a.view-publication:hover {
+    background-color: #D8B4FE;
+    color: #0C0613;
+}
+
+#work a.view-publication:active {
+    background-color: #0C0613;
+    color: #FFFFFF;
+    transform: translateY(-1px);
+}
+
 /* FULL-SCREEN PROJECT MODAL */
 
 .project-modal {
