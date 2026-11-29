@@ -366,10 +366,13 @@ abbr:hover {
     border: none;
     border-bottom: 2px solid #e1e8ed;
 
-    font-size: 1rem;
-    color: #0C0613;
-    line-height: 1.7;
-    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #2d3748;
+    background-color: #edf2f7;
+    padding: 0.6rem 0.75rem;
+    border-left: 4px solid #0C0613;
+    border-radius: 0 6px 6px 0;
 }
 
 #work .project-card h4 {
