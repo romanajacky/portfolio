@@ -423,7 +423,7 @@ abbr:hover {
     margin: 0;
     padding-left: 18px;
 
-    border-left: 3px solid #D8B4FE;
+    border-left: 3px solid #0C0613;
 
     color: #0C0613;
     font-size: 25px;
@@ -452,8 +452,8 @@ abbr:hover {
     margin: 0 0 35px;
     padding: 28px 30px;
 
-    border: 1px solid #DCE3E8;
-    background: #FFFFFF;
+    border: 1px solid #edf2f7;
+    background: #0C0613;
 
     box-shadow: none;
     overflow-wrap: anywhere;
