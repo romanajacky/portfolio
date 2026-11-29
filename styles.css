@@ -445,8 +445,9 @@ abbr:hover {
     align-items: start;
 
     width: 100%;
-    padding: 70px 8%;
-    background: #FFFFFF;
+    padding: 5rem 4rem;;
+    background: #edf2f7;
+    color: #0C0613;
 }
 
 /* LEFT COLUMN: PUBLICATIONS HEADING */
