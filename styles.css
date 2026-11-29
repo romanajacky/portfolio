@@ -388,8 +388,6 @@ abbr:hover {
     text-align: left;
 }
 
-
-
 /* VIEW PROJECT LINK */
 
 #work a.view-project {
@@ -423,9 +421,7 @@ abbr:hover {
     transform: translateY(-1px);
 }
 
-/* =====================================
-   FEATURED PUBLICATIONS
-===================================== */
+/*FEATURED PUBLICATIONS*/
 
 #researchandpublications {
     display: grid;
@@ -448,9 +444,9 @@ abbr:hover {
     margin: 0;
     padding-left: 18px;
 
-    border-left: 3px solid #527C9B;
+    border-left: 3px solid #D8B4FE;
 
-    color: #263746;
+    color: #0C0613;
     font-size: 25px;
     font-weight: 600;
     line-height: 1.5;
