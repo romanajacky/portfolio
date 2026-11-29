@@ -388,18 +388,7 @@ abbr:hover {
     text-align: left;
 }
 
-/* PROJECT SKILLS */
 
-#work .project-card p:last-of-type {
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: #2d3748;
-    background-color: #edf2f7;
-    padding: 0.6rem 0.75rem;
-    border-left: 4px solid #0C0613;
-    border-radius: 0 6px 6px 0;
-    text-align: left;
-}
 
 /* VIEW PROJECT LINK */
 
