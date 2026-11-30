@@ -507,6 +507,58 @@ a.view-publication:active {
     transform: translateY(-1px);
 }
 
+
+/* TECH STACK SECTION */
+
+.tech-stack-section {
+    padding: 60px 8%;
+    background-color: #0C0613;
+    color: #EFDEFD;
+}
+
+.tech-stack-section h2 {
+    color: #D8B4FE;
+    margin-bottom: 35px;
+}
+
+.tech-category {
+    margin-bottom: 30px;
+}
+
+.tech-category h3 {
+    color: #D8B4FE;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.tech-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+}
+
+.tech-badges img {
+    display: inline-block;
+    height: 20px;
+    max-width: 100%;
+    transition: transform 0.2s ease;
+}
+
+.tech-badges img:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .tech-stack-section {
+        padding: 40px 5%;
+    }
+
+    .tech-badges {
+        gap: 7px;
+    }
+}
+
 /* FULL-SCREEN PROJECT MODAL */
 
 .project-modal {
