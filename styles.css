@@ -410,7 +410,7 @@ abbr:hover {
 
     width: 100%;
     padding: 5rem 4rem;;
-    background: #edf2f7;
+    background: #FFFFFF;
     color: #0C0613;
 }
 
@@ -511,7 +511,7 @@ a.view-publication:active {
 /* TECH STACK SECTION */
 
 .tech-stack-section {
-    padding: 60px 8%;
+    padding: 5rem 4rem;
     background-color: #0C0613;
     color: #EFDEFD;
 }
@@ -526,7 +526,7 @@ a.view-publication:active {
 }
 
 .tech-category h3 {
-    color: #D8B4FE;
+    color: #EFDEFD;
     font-size: 1.1rem;
     margin-bottom: 12px;
 }
