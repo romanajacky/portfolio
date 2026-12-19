@@ -175,6 +175,13 @@ h2 {
     background-position: center;
 }
 
+#home span {
+    text-shadow:
+        3px 2px 3px #FC8AF6,
+        -3px -2px 3px #048BCA,
+        5px 4px 3px #FFFFFF;
+}
+
 #home p:first-child {
     max-width: 100%;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
