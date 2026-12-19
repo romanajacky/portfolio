@@ -749,27 +749,32 @@ textarea:focus {
 }
 
 
-/* HIRE ME WHATSAPP ICON */
+/* HIRE ME WHATSAPP */
 
 .hire-me {
-    position: fixed;
-    top: 25px;
+    position: absolute;
+    top: 110px;
     right: 5%;
-    z-index: 9999;
 
     display: inline-flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.65rem;
 
     text-decoration: none;
-    color: var(--color-secondary);
-    font-family: 'Trebuchet MS', sans-serif;
+    color: #EFDEFD;
 
-    animation: hireMeFloat 3s ease-in-out infinite;
-    transition: opacity 0.3s ease;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+                 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    transition: opacity 0.3s ease, transform 0.3s ease;
+
+    z-index: 10;
 }
 
-/* SPEECH BUBBLE ICON */
+.hire-me:hover {
+    opacity: 0.85;
+    transform: translateX(-5px);
+}
 
 .hire-me__icon {
     display: block;
@@ -777,56 +782,25 @@ textarea:focus {
     height: 40px;
     flex: none;
 
-    filter:
-        drop-shadow(3px 2px 3px #FC8AF6)
-        drop-shadow(-3px -2px 3px #048BCA)
-        drop-shadow(5px 4px 3px #FFFFFF);
-
-    transition: transform 0.3s ease;
+    filter: none;
 }
 
-/* HIRE ME LABEL */
-
 .hire-me__label {
-    font-size: 0.8rem;
-    font-weight: 700;
+    font-size: 0.72rem;
+    font-weight: 600;
     letter-spacing: 0.28em;
     text-transform: uppercase;
     line-height: 1;
 
-    text-shadow:
-        3px 2px 3px #FC8AF6,
-        -3px -2px 3px #048BCA,
-        5px 4px 3px #FFFFFF;
+    color: #EFDEFD;
+    text-shadow: none;
 }
 
-/* SUBTLE INWARD AND RETURNING MOVEMENT */
-
-@keyframes hireMeFloat {
-    0%, 100% {
-        transform: translateX(0);
-    }
-
-    50% {
-        transform: translateX(-5px);
-    }
-}
-
-/* HOVER EFFECT */
-
-.hire-me:hover {
-    opacity: 0.85;
-}
-
-.hire-me:hover .hire-me__icon {
-    transform: scale(1.12);
-}
-
-/* TABLETS */
+/* TABLET */
 
 @media (min-width: 601px) and (max-width: 1000px) {
     .hire-me {
-        top: 25px;
+        top: 110px;
         right: 3%;
     }
 
@@ -836,11 +810,11 @@ textarea:focus {
     }
 }
 
-/* MOBILE PHONES */
+/* MOBILE */
 
 @media (max-width: 600px) {
     .hire-me {
-        top: 18px;
+        top: 105px;
         right: 1rem;
         gap: 0.45rem;
     }
@@ -852,34 +826,20 @@ textarea:focus {
 
     .hire-me__label {
         font-size: 0.65rem;
-        letter-spacing: 0.16em;
+        letter-spacing: 0.18em;
     }
 }
 
-/* EXTRA-SMALL PHONES */
+/* EXTRA SMALL SCREENS */
 
 @media (max-width: 360px) {
     .hire-me {
         right: 0.65rem;
-        gap: 0.3rem;
     }
 
     .hire-me__icon {
         width: 29px;
         height: 29px;
-    }
-
-    .hire-me__label {
-        font-size: 0.58rem;
-        letter-spacing: 0.12em;
-    }
-}
-
-/* REDUCED MOTION ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-    .hire-me {
-        animation: none;
     }
 }
 
