@@ -818,7 +818,7 @@ textarea:focus {
 /* TABLET */
 @media (min-width: 601px) and (max-width: 1000px) {
     .hire-me {
-        top: 75px;
+        top: 88px;
         right: 3%;
     }
 
@@ -831,7 +831,7 @@ textarea:focus {
 /* MOBILE */
 @media (max-width: 600px) {
     .hire-me {
-        top: 65px;
+        top: 82px;
         right: 1rem;
         gap: 0.45rem;
     }
@@ -850,7 +850,7 @@ textarea:focus {
 /* EXTRA SMALL SCREENS */
 @media (max-width: 360px) {
     .hire-me {
-        top: 55px;
+        top: 78px;
         right: 0.65rem;
     }
 
