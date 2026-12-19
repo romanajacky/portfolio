@@ -815,48 +815,6 @@ textarea:focus {
     }
 }
 
-/* TABLET */
-@media (min-width: 601px) and (max-width: 1000px) {
-    .hire-me {
-        top: 100px;
-        right: 3%;
-    }
-}
-
-/* MOBILE */
-@media (max-width: 600px) {
-    .hire-me {
-        top: 95px;
-        right: 1rem;
-        gap: 0.45rem;
-    }
-}
-
-/* EXTRA SMALL SCREENS */
-@media (max-width: 360px) {
-    .hire-me {
-        top: 90px;
-        right: 0.65rem;
-    }
-}
-
-/* EXTRA SMALL SCREENS */
-@media (max-width: 360px) {
-    .hire-me {
-        top: 78px;
-        right: 0.65rem;
-    }
-
-    .hire-me__icon {
-        width: 29px;
-        height: 29px;
-    }
-
-    .hire-me__label {
-        font-size: 0.6rem;
-    }
-}
-
 /* FOOTER */
 
 .footer {
@@ -1401,5 +1359,32 @@ span.copyright {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+}
+
+/* FINAL HIRE ME POSITION OVERRIDE */
+
+.hire-me {
+    top: 115px !important;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 1000px) {
+    .hire-me {
+        top: 115px !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hire-me {
+        top: 110px !important;
+    }
+}
+
+/* EXTRA SMALL SCREENS */
+@media (max-width: 360px) {
+    .hire-me {
+        top: 105px !important;
     }
 }
