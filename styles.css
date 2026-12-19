@@ -36,6 +36,18 @@ h2 {
     font-weight: 800;
 }
 
+/* GLOBAL FOCUS STYLES (FIX: added keyboard accessibility) */
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.menu-toggle:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #D8B4FE;
+    outline-offset: 2px;
+}
+
 /* NAVBAR */
 
 .navbar {
@@ -86,7 +98,7 @@ h2 {
     color: #D8B4FE;
     text-decoration: none;
     font-weight: 600;
-    font-size: 0.85rem;
+    font-size: 0.9rem;      /* FIX: bumped from 0.85rem for legibility */
     letter-spacing: 1px;
     transition: color 0.3s ease;
 }
@@ -167,14 +179,17 @@ h2 {
     font-weight: 700;
     line-height: 1.2;
     margin: 1.5rem 0;
-    color: #FFFFFF;
+    /* FIX: was #FFFFFF over a light-lavender band — poor contrast.
+       Dark text reads correctly across the whole gradient. */
+    color: #0C0613;
 }
 
 #home p:nth-child(2) {
     max-width: 700px;
     width: 100%;
     font-size: clamp(1rem, 2vw, 1.25rem);
-    color: #FFFFFF;
+    /* FIX: same contrast issue — darken to match heading */
+    color: #0C0613;
     margin: 0 0 2rem;
     text-align: left;
 }
@@ -268,7 +283,7 @@ abbr {
     text-decoration: underline dotted #0C0613;
     text-decoration-thickness: 1.5px;
     text-underline-offset: 4px;
-    cursor: pointer;
+    cursor: help;          /* FIX: was `pointer` — abbr tooltips use `help` */
     transition: color 0.3s ease, text-decoration-color 0.3s ease;
 }
 
@@ -325,7 +340,7 @@ abbr:hover {
     background-color: #EFDEFD;
     width: 100%;
     min-width: 0;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 1 / 1;   /* FIX: only meaningful on desktop — overridden on smaller breakpoints */
     padding: 1.5rem;
     margin: 0;
     box-shadow: 0 4px 8px gray;
@@ -345,9 +360,9 @@ abbr:hover {
     margin: 0;
     padding: 0;
     border: none;
+    /* FIX: removed `border-bottom: 2px solid #e1e8ed` — invisible on #EFDEFD */
     font-size: 1rem;
     color: #0C0613;
-    border-bottom: 2px solid #e1e8ed;
     line-height: 1.7;
 }
 
@@ -358,14 +373,17 @@ abbr:hover {
     color: #0C0613;
 }
 
-#work p {
+/* FIX: narrowed selector from `#work p` to `#work .project-card p`
+   so the badge-style rule below actually wins on desktop.
+   Previously the ID selector (1,0,1) beat `.project-card p:last-of-type` (0,2,1). */
+#work .project-card p {
     font-size: 1.05rem;
     line-height: 1.7;
     color: #0C0613;
     margin-bottom: 15px;
 }
 
-.project-card p:last-of-type {
+#work .project-card p:last-of-type {
     font-size: 0.85rem;
     font-weight: 500;
     color: #2d3748;
@@ -400,7 +418,7 @@ abbr:hover {
     transform: translateY(-1px);
 }
 
-/*FEATURED PUBLICATIONS*/
+/* FEATURED PUBLICATIONS */
 
 #researchandpublications {
     display: grid;
@@ -409,7 +427,7 @@ abbr:hover {
     align-items: start;
 
     width: 100%;
-    padding: 5rem 4rem;;
+    padding: 5rem 4rem;    /* FIX: removed stray extra semicolon */
     background: #FFFFFF;
     color: #0C0613;
 }
@@ -506,7 +524,6 @@ a.view-publication:active {
     color: #FFFFFF;
     transform: translateY(-1px);
 }
-
 
 /* TECH STACK SECTION */
 
@@ -622,7 +639,7 @@ a.view-publication:active {
 
 #project-modal #close-project:hover {
     color: #FFFFFF;
-    transform: none;
+    /* FIX: removed redundant `transform: none` (no transform set to undo) */
 }
 
 #project-frame {
@@ -632,7 +649,7 @@ a.view-publication:active {
     min-height: 0;
     height: auto;
     border: none;
-    background-color: #FFFFFF;
+    background-color: #FFFFFF;  /* note: flashes white if embedded project is dark */
     display: block;
 }
 
@@ -757,7 +774,9 @@ textarea:focus {
     font-size: 0.9rem;
     font-weight: 600;
     font-family: 'Trebuchet MS', Arial, sans-serif;
-    border-top: 1px solid #0C0613;
+    /* FIX: was `1px solid #0C0613` — invisible against same bg.
+       Use a subtle lavender divider instead. */
+    border-top: 1px solid #26004D;
 }
 
 span.copyright {
@@ -808,7 +827,7 @@ span.copyright {
     }
 
     .nav-links a {
-        font-size: 0.75rem;
+        font-size: 0.8rem;   /* FIX: bumped from 0.75rem for legibility */
         letter-spacing: 0.5px;
     }
 
@@ -842,6 +861,7 @@ span.copyright {
         height: 350px;
         min-height: 350px;
         max-height: 350px;
+        aspect-ratio: auto;   /* FIX: explicit height overrides square ratio */
     }
 
     #researchandpublications {
@@ -1037,6 +1057,7 @@ span.copyright {
         min-height: 300px;
         max-height: 300px;
         padding: 1.25rem;
+        aspect-ratio: auto;   /* FIX: explicit height overrides square ratio */
     }
 
     #work .project-card h4 {
@@ -1047,7 +1068,9 @@ span.copyright {
         font-size: 0.95rem;
     }
 
-    #work p {
+    /* FIX: kept selector scoped to `.project-card p` (matching desktop fix)
+       so the badge rule below stays in effect. */
+    #work .project-card p {
         font-size: 0.85rem;
         font-weight: 500;
         color: #2d3748;
@@ -1055,7 +1078,7 @@ span.copyright {
         padding: 0.6rem 0.75rem;
         border-left: 4px solid #0C0613;
         border-radius: 0 6px 6px 0;
-        }
+    }
 
     #work a.view-project {
         max-width: 100%;
