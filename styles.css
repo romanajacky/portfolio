@@ -1365,24 +1365,48 @@ span.copyright {
 /* TABLET */
 @media (min-width: 601px) and (max-width: 1000px) {
     .hire-me {
-        top: 100px;
-        right: 3%;
+        top: 100px !important;
+        right: 3% !important;
+    }
+
+    .hire-me__icon {
+        width: 36px !important;
+        height: 36px !important;
     }
 }
 
 /* MOBILE */
 @media (max-width: 600px) {
     .hire-me {
-        top: 95px;
-        right: 1rem;
-        gap: 0.45rem;
+        top: 95px !important;
+        right: 1rem !important;
+        gap: 0.45rem !important;
+    }
+
+    .hire-me__icon {
+        width: 32px !important;
+        height: 32px !important;
+    }
+
+    .hire-me__label {
+        font-size: 0.65rem !important;
+        letter-spacing: 0.2em !important;
     }
 }
 
 /* EXTRA SMALL SCREENS */
 @media (max-width: 360px) {
     .hire-me {
-        top: 90px;
-        right: 0.65rem;
+        top: 90px !important;
+        right: 0.65rem !important;
+    }
+
+    .hire-me__icon {
+        width: 29px !important;
+        height: 29px !important;
+    }
+
+    .hire-me__label {
+        font-size: 0.6rem !important;
     }
 }
