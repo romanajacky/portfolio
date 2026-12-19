@@ -1365,7 +1365,7 @@ span.copyright {
 /* TABLET */
 @media (min-width: 601px) and (max-width: 1000px) {
     .hire-me {
-        top: 95px !important;
+        top: 90px !important;
         right: 3% !important;
     }
 }
@@ -1373,16 +1373,15 @@ span.copyright {
 /* MOBILE */
 @media (max-width: 600px) {
     .hire-me {
-        top: 90px !important;
+        top: 85px !important;
         right: 1rem !important;
-        gap: 0.45rem !important;
     }
 }
 
 /* EXTRA SMALL SCREENS */
 @media (max-width: 360px) {
     .hire-me {
-        top: 85px !important;
+        top: 80px !important;
         right: 0.65rem !important;
     }
 }
