@@ -818,32 +818,25 @@ textarea:focus {
 /* TABLET */
 @media (min-width: 601px) and (max-width: 1000px) {
     .hire-me {
-        top: 88px;
+        top: 100px;
         right: 3%;
-    }
-
-    .hire-me__icon {
-        width: 36px;
-        height: 36px;
     }
 }
 
 /* MOBILE */
 @media (max-width: 600px) {
     .hire-me {
-        top: 82px;
+        top: 95px;
         right: 1rem;
         gap: 0.45rem;
     }
+}
 
-    .hire-me__icon {
-        width: 32px;
-        height: 32px;
-    }
-
-    .hire-me__label {
-        font-size: 0.65rem;
-        letter-spacing: 0.2em;
+/* EXTRA SMALL SCREENS */
+@media (max-width: 360px) {
+    .hire-me {
+        top: 90px;
+        right: 0.65rem;
     }
 }
 
