@@ -753,7 +753,7 @@ textarea:focus {
 /* HIRE ME WHATSAPP */
 
 .hire-me {
-    position: absolute;
+    position: static;
     top: 110px;
     right: 5%;
 
@@ -762,7 +762,7 @@ textarea:focus {
     gap: 0.65rem;
 
     text-decoration: none;
-    color: #EFDEFD;
+    color: #048BCA;
 
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
                  'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
