@@ -748,62 +748,138 @@ textarea:focus {
     display: none;
 }
 
-/* HIRE ME ICON */
+
+/* HIRE ME WHATSAPP ICON */
 
 .hire-me {
     position: fixed;
     top: 25px;
-    right: 35px;
+    right: 5%;
     z-index: 9999;
 
     display: inline-flex;
     align-items: center;
-    gap: 0.65rem;
+    gap: 0.75rem;
 
     text-decoration: none;
-    color: #EFDEFD;
-    font-family: "Trebuchet MS", sans-serif;
+    color: var(--color-secondary);
+    font-family: 'Trebuchet MS', sans-serif;
 
-    transition: opacity 0.2s ease;
+    animation: hireMeFloat 3s ease-in-out infinite;
+    transition: opacity 0.3s ease;
 }
 
-.hire-me:hover {
-    opacity: 0.7;
-}
+/* SPEECH BUBBLE ICON */
 
 .hire-me__icon {
     display: block;
-    width: 32px;
-    height: 32px;
+    width: 40px;
+    height: 40px;
     flex: none;
+
+    filter:
+        drop-shadow(3px 2px 3px #FC8AF6)
+        drop-shadow(-3px -2px 3px #048BCA)
+        drop-shadow(5px 4px 3px #FFFFFF);
+
+    transition: transform 0.3s ease;
 }
 
+/* HIRE ME LABEL */
+
 .hire-me__label {
-    font-size: 0.72rem;
-    font-weight: 600;
+    font-size: 0.8rem;
+    font-weight: 700;
     letter-spacing: 0.28em;
     text-transform: uppercase;
     line-height: 1;
-    text-shadow: none;
+
+    text-shadow:
+        3px 2px 3px #FC8AF6,
+        -3px -2px 3px #048BCA,
+        5px 4px 3px #FFFFFF;
 }
 
-/* MOBILE POSITIONING */
+/* SUBTLE INWARD AND RETURNING MOVEMENT */
+
+@keyframes hireMeFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-5px);
+    }
+}
+
+/* HOVER EFFECT */
+
+.hire-me:hover {
+    opacity: 0.85;
+}
+
+.hire-me:hover .hire-me__icon {
+    transform: scale(1.12);
+}
+
+/* TABLETS */
+
+@media (min-width: 601px) and (max-width: 1000px) {
+    .hire-me {
+        top: 25px;
+        right: 3%;
+    }
+
+    .hire-me__icon {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+/* MOBILE PHONES */
 
 @media (max-width: 600px) {
     .hire-me {
         top: 18px;
-        right: 18px;
-        gap: 0.4rem;
+        right: 1rem;
+        gap: 0.45rem;
     }
 
     .hire-me__icon {
-        width: 27px;
-        height: 27px;
+        width: 32px;
+        height: 32px;
     }
 
     .hire-me__label {
-        font-size: 0.62rem;
-        letter-spacing: 0.18em;
+        font-size: 0.65rem;
+        letter-spacing: 0.16em;
+    }
+}
+
+/* EXTRA-SMALL PHONES */
+
+@media (max-width: 360px) {
+    .hire-me {
+        right: 0.65rem;
+        gap: 0.3rem;
+    }
+
+    .hire-me__icon {
+        width: 29px;
+        height: 29px;
+    }
+
+    .hire-me__label {
+        font-size: 0.58rem;
+        letter-spacing: 0.12em;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .hire-me {
+        animation: none;
     }
 }
 
