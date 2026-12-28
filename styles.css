@@ -306,7 +306,12 @@ abbr:hover {
 }
 
 .discover-btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: max-content;
+    align-self: flex-start;
     padding: 12px 28px;
     background: linear-gradient(135deg, #6A1B9A, #421064);
     color: #EFDEFD;
@@ -314,7 +319,7 @@ abbr:hover {
     font-family: 'Trebuchet MS', sans-serif;
     font-size: 15px;
     font-weight: 600;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
     border: 1px solid #D8B4FE;
     border-radius: 30px;
     transition: all 0.3s ease;
