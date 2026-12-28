@@ -333,6 +333,12 @@ abbr:hover {
     box-shadow: 0 6px 20px rgba(216, 180, 254, 0.25);
 }
 
+.discover-btn {
+    display: table;
+    margin: 20px auto 0;
+    width: fit-content;
+}
+
 /* WORK */
 
 #work {
